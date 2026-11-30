@@ -1,4 +1,4 @@
-# AI-Projektportefølje-Ansøgning-til-Søstrene-Grene
+# AI-Projektportefølje
 ## 📚 Projekter
 
 - [📘 Projekt 1 – RAG Chatbot](./Projekt_1_RAG_Chatbot)
